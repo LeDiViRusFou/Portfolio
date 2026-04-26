@@ -471,12 +471,15 @@ a   { text-decoration: none; color: inherit; }
 /* ─── Shared marquee engine ─── */
 .marquee {
   display: flex;
+  min-width: 100%;
   width: max-content;
   animation: marqueeMove var(--marquee-duration, 28s) linear infinite;
   will-change: transform;
 }
 
 .marquee .marquee__half {
+  display: flex;
+  align-items: center;
   flex-shrink: 0;
 }
 

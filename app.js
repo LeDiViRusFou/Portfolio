@@ -35,11 +35,34 @@
     syncMarqueeClones();
   }
 
+  function ensureMarqueeCoverage(track) {
+    const wrapper = track.parentElement;
+    if (!wrapper || !wrapper.classList.contains("marquee")) return;
+
+    track.querySelectorAll('[data-marquee-fill="true"]').forEach((el) => el.remove());
+
+    const seedItems = Array.from(track.children);
+    if (!seedItems.length) return;
+
+    let guard = 0;
+    while (track.scrollWidth < wrapper.clientWidth * 1.15 && guard < 8) {
+      seedItems.forEach((item) => {
+        const duplicate = item.cloneNode(true);
+        duplicate.setAttribute("data-marquee-fill", "true");
+        track.appendChild(duplicate);
+      });
+      guard += 1;
+    }
+  }
+
   function syncMarqueeClones() {
     document.querySelectorAll("[data-marquee]").forEach((original) => {
       // After setupInfiniteMarquees, the clone is the next sibling inside the .marquee wrapper
       const wrapper = original.parentElement;
       if (!wrapper || !wrapper.classList.contains("marquee")) return;
+
+      ensureMarqueeCoverage(original);
+
       const clone = original.nextElementSibling;
       if (clone && clone.getAttribute("aria-hidden") === "true") {
         clone.innerHTML = original.innerHTML;
@@ -95,8 +118,11 @@
 
   function setupNavBehavior() {
     const nav = document.getElementById("nav");
+    if (!nav) return;
+
     const sections = document.querySelectorAll("section[id]");
-    const navLinks = Array.from(document.querySelectorAll('.nav__link[href^="#"]'));
+    const navLinks = Array.from(document.querySelectorAll(".nav__link"));
+    const hashLinks = navLinks.filter((link) => (link.getAttribute("href") || "").startsWith("#"));
     let lastY = 0;
 
     window.addEventListener(
@@ -115,6 +141,8 @@
     );
 
     function updateActiveLink() {
+      if (!sections.length || !hashLinks.length) return;
+
       const marker = window.scrollY + window.innerHeight * 0.3;
       let currentId = "";
 
@@ -124,11 +152,21 @@
         }
       });
 
-      navLinks.forEach((link) => {
+      hashLinks.forEach((link) => {
         const isActive = link.getAttribute("href") === `#${currentId}`;
         link.classList.toggle("is-active", isActive);
       });
     }
+
+    const currentPage = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
+    navLinks.forEach((link) => {
+      const href = (link.getAttribute("href") || "").toLowerCase();
+      if (href.startsWith("#")) return;
+
+      const linkPage = href.split("#")[0] || "index.html";
+      const isCurrent = linkPage === currentPage;
+      link.classList.toggle("is-active", isCurrent);
+    });
 
     updateActiveLink();
     window.addEventListener("scroll", updateActiveLink, { passive: true });
@@ -187,8 +225,26 @@
       track.classList.add("marquee__half");
       clone.classList.add("marquee__half");
 
+      ensureMarqueeCoverage(track);
+      clone.innerHTML = track.innerHTML;
+
       track.dataset.ready = "true";
     });
+  }
+
+  function setupMarqueeResizeSync() {
+    let rafId = null;
+
+    window.addEventListener(
+      "resize",
+      () => {
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = requestAnimationFrame(() => {
+          syncMarqueeClones();
+        });
+      },
+      { passive: true }
+    );
   }
 
   function setupBackToTop() {
@@ -229,4 +285,5 @@
   setupExhibitionTilt();
   setupBackToTop();
   setupMarqueeHoverPause();
+  setupMarqueeResizeSync();
 })();
