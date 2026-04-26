@@ -25,61 +25,111 @@ window.SITE_TRANSLATIONS = {
       skipToContent: "Aller au contenu"
     },
     nav: {
-      location: "Clément Faillet Turon",
-      about: "A propos",
-      exhibitions: "Mes comptetences",
-      collections: "Mes projets",
-      brand: "Langue"
+      location: "Clement Faillet Turon",
+      home: "Accueil",
+      formation: "Formation",
+      projects: "Projets",
+      experience: "Experience",
+      brand: "Portfolio"
     },
     hero: {
-      since: "(Depuis 2018)",
+      since: "(Portfolio digital)",
       titleLine1: "Marketing",
       titleLine2: "Digital",
-      subtitle: "citation ici"
+      subtitle: "J'aide les marques a accelerer leur croissance avec une strategie claire, des contenus solides et des campagnes performantes."
     },
     about: {
       label: "a propos",
-      text: "ICI TU MET un texte sur toi"
+      text: "Je construis des dispositifs marketing qui relient branding, acquisition et conversion. Mon objectif: creer des experiences utiles et mesurables qui font progresser les projets." 
     },
     exhibitions: {
-      label: "Expositions de la galerie",
-      card1: "Tresors du monde<br/>antique",
-      card2: "Maitres<br/>modernes",
-      card3: "Nature et science<br/>Merveilles",
-      card4: "Pulse et<br/>pause",
-      cta: "Reserver des billets"
+      label: "competences cles",
+      card1: "Strategie de<br/>marque",
+      card2: "Acquisition<br/>digitale",
+      card3: "SEO, contenu et<br/>editorial",
+      card4: "No-code et<br/>automatisation",
+      cta: "Me contacter"
     },
     ticker: {
-      item1: "Tresors du monde antique",
-      item2: "Maitres modernes",
-      item3: "Merveilles de la nature et de la science",
-      item4: "Pulse et pause"
+      item1: "Positionnement et storytelling",
+      item2: "Performance marketing",
+      item3: "UX et conversion",
+      item4: "Pilotage par la data"
     },
     collections: {
-      label: "collections",
-      text: "Des artefacts antiques aux chefs-d'oeuvre contemporains, nos collections traversent des siecles de creativite et d'innovation humaine. Chaque galerie vous invite a explorer l'histoire, la culture et l'art a travers des objets qui ont faconne le monde.",
-      item1: "Visions en couleur",
-      item2: "Magnolia",
-      item3: "Murmures sur toile",
-      item4: "Coups de pinceau intemporels"
+      label: "projets en avant",
+      text: "De la strategie a l'execution, chaque projet est pense pour produire des resultats concrets, durables et lisibles.",
+      item1: "Lancement de marque",
+      item2: "Refonte tunnel de vente",
+      item3: "Campagne social ads",
+      item4: "Systeme CRM automatise"
     },
-    testimonials: {
-      label: "Temoignages",
-      quote1: "\"Une direction artistique remarquable. Chaque visite est une experience memorisable.\"",
-      author1: "Camille R. <span>Collectionneuse</span>",
-      quote2: "\"Un portfolio institutionnel elegant, clair et ultra professionnel.\"",
-      author2: "Noah P. <span>Directeur Creatif</span>",
-      quote3: "\"L'UX est fluide, rapide et inspire confiance des les premieres secondes.\"",
-      author3: "Lea D. <span>Curatrice</span>"
+    formation: {
+      meta: "Parcours academique",
+      titleLine1: "Formation",
+      titleLine2: "et certifications",
+      subtitle: "Un parcours construit autour du marketing digital, de la strategie de marque et de la creation de campagnes performantes.",
+      introLabel: "vision",
+      introText: "Je me forme en continu pour combiner approche strategique, creativite et maitrise des outils no-code, SEO et acquisition.",
+      trackLabel: "parcours",
+      trackText: "Les formations et certifications qui structurent mon profil et mes methodes de travail.",
+      item1: "Bachelor Marketing Digital",
+      item1Year: "2022",
+      item2: "Certification Google Analytics",
+      item2Year: "2023",
+      item3: "SEO et strategie de contenu",
+      item3Year: "2024",
+      item4: "No-code et automatisation",
+      item4Year: "2025"
+    },
+    projects: {
+      meta: "Realisation",
+      titleLine1: "Projets",
+      titleLine2: "selectionnes",
+      subtitle: "Une selection de projets marketing digital, branding et acquisition menes avec une approche orientee resultat.",
+      gridLabel: "cas recents",
+      ticker1: "Brand strategy",
+      ticker2: "Paid social",
+      ticker3: "SEO content",
+      ticker4: "Landing pages",
+      card1: "Audit de marque et repositionnement",
+      card2: "Tunnel d'acquisition full-funnel",
+      card3: "Refonte UX et page de conversion",
+      card4: "Automatisation CRM et nurturing",
+      impactLabel: "impact",
+      impactText: "Chaque projet est pense pour aligner identite de marque, performance et experience utilisateur.",
+      item1: "+72% leads qualifies",
+      item2: "ROAS x3,1 sur 90 jours",
+      item3: "Pilotage data en temps reel",
+      item4: "Ligne editoriale optimisee SEO"
+    },
+    experience: {
+      meta: "Parcours professionnel",
+      titleLine1: "Experience",
+      titleLine2: "terrain",
+      subtitle: "Des missions en startup, en agence et en environnement entrepreneurial pour piloter des strategies digitales de bout en bout.",
+      timelineLabel: "timeline",
+      job1Title: "Charge de marketing digital",
+      job1Meta: "2025 - Aujourd'hui <span>Freelance</span>",
+      job2Title: "Assistant communication et social media",
+      job2Meta: "2024 - 2025 <span>Agence digitale</span>",
+      job3Title: "Alternant growth marketing",
+      job3Meta: "2023 - 2024 <span>Startup B2B</span>",
+      tagline: "Strategie, execution, mesure: une approche complete pour faire progresser les marques.",
+      cta: "Discuter d'un projet",
+      ticker1: "Acquisition digitale",
+      ticker2: "Content strategy",
+      ticker3: "Email marketing",
+      ticker4: "Reporting KPI"
     },
     footer: {
-      about: "A propos",
-      exhibitions: "Expositions",
-      collections: "Collections",
-      testimonials: "Temoignages",
-      location: "LA, Californie",
-      hours: "Horaires de bureau | Lundi - Vendredi 11h - 14h",
-      copy: "© 2024 Modo Museum · Tous droits reserves"
+      home: "Accueil",
+      formation: "Formation",
+      projects: "Projets",
+      experience: "Experience",
+      location: "France",
+      hours: "Disponible pour alternance, stage et missions freelance",
+      copy: "© 2026 Clement Faillet Turon · Tous droits reserves"
     }
   },
   en: {
@@ -87,62 +137,111 @@ window.SITE_TRANSLATIONS = {
       skipToContent: "Skip to content"
     },
     nav: {
-      location: "LA, California",
-      about: "About",
-      exhibitions: "Exhibitions",
-      collections: "Collections",
-      testimonials: "Testimonials",
-      brand: "Modo Museum"
+      location: "Clement Faillet Turon",
+      home: "Home",
+      formation: "Education",
+      projects: "Projects",
+      experience: "Experience",
+      brand: "Portfolio"
     },
     hero: {
-      since: "(Since 2018)",
-      titleLine1: "Modo",
-      titleLine2: "Museum",
-      subtitle: "Step into a world of timeless stories,<br/>rare collections, and unforgettable experiences."
+      since: "(Digital portfolio)",
+      titleLine1: "Digital",
+      titleLine2: "Marketing",
+      subtitle: "I help brands grow with clear strategy, sharp content and high-performing campaigns."
     },
     about: {
       label: "about",
-      text: "Founded to preserve and celebrate art, history, and culture, our museum brings together treasures from across centuries and continents. Whether you're passionate about ancient civilizations, fascinated by modern art, or looking for an inspiring day out, our galleries and experiences offer something for everyone."
+      text: "I design marketing systems that connect branding, acquisition and conversion. My focus is to build useful and measurable experiences that move projects forward."
     },
     exhibitions: {
-      label: "Gallery exhibitions",
-      card1: "Treasures of the<br/>Ancient World",
-      card2: "Modern<br/>Masters",
-      card3: "Nature &amp; Science<br/>Wonders",
-      card4: "Pulse &amp;<br/>Pause",
-      cta: "Get tickets"
+      label: "core skills",
+      card1: "Brand<br/>strategy",
+      card2: "Digital<br/>acquisition",
+      card3: "SEO, content and<br/>editorial",
+      card4: "No-code and<br/>automation",
+      cta: "Contact me"
     },
     ticker: {
-      item1: "Treasures of the Ancient World",
-      item2: "Modern Masters",
-      item3: "Nature &amp; Science Wonders",
-      item4: "Pulse &amp; Pause"
+      item1: "Positioning and storytelling",
+      item2: "Performance marketing",
+      item3: "UX and conversion",
+      item4: "Data-driven execution"
     },
     collections: {
-      label: "collections",
-      text: "From ancient artifacts to contemporary masterpieces, our collections span centuries of human creativity and innovation. Each gallery invites you to explore history, culture, and art through objects that have shaped the world.",
-      item1: "Visions in Color",
-      item2: "Magnolia",
-      item3: "Whispers on Canvas",
-      item4: "Timeless Brushstrokes"
+      label: "featured projects",
+      text: "From strategy to execution, each project is designed to generate clear and sustainable results.",
+      item1: "Brand launch",
+      item2: "Sales funnel redesign",
+      item3: "Social ads campaign",
+      item4: "Automated CRM system"
     },
-    testimonials: {
-      label: "Testimonials",
-      quote1: "\"Remarkable artistic direction. Every visit becomes a memorable experience.\"",
-      author1: "Camille R. <span>Collector</span>",
-      quote2: "\"An elegant, clear and genuinely high-end institutional portfolio.\"",
-      author2: "Noah P. <span>Creative Director</span>",
-      quote3: "\"The UX is fluid, fast, and inspires trust from the very first seconds.\"",
-      author3: "Lea D. <span>Curator</span>"
+    formation: {
+      meta: "Academic journey",
+      titleLine1: "Education",
+      titleLine2: "and certifications",
+      subtitle: "A path built around digital marketing, brand strategy and performance campaign design.",
+      introLabel: "vision",
+      introText: "I keep learning to combine strategic thinking, creativity and mastery of no-code, SEO and acquisition tools.",
+      trackLabel: "journey",
+      trackText: "The programs and certifications that structure my profile and working methods.",
+      item1: "Bachelor in Digital Marketing",
+      item1Year: "2022",
+      item2: "Google Analytics Certification",
+      item2Year: "2023",
+      item3: "SEO and content strategy",
+      item3Year: "2024",
+      item4: "No-code and automation",
+      item4Year: "2025"
+    },
+    projects: {
+      meta: "Work",
+      titleLine1: "Selected",
+      titleLine2: "projects",
+      subtitle: "A selection of digital marketing, branding and acquisition projects delivered with a results-first approach.",
+      gridLabel: "recent cases",
+      ticker1: "Brand strategy",
+      ticker2: "Paid social",
+      ticker3: "SEO content",
+      ticker4: "Landing pages",
+      card1: "Brand audit and repositioning",
+      card2: "Full-funnel acquisition system",
+      card3: "UX redesign and conversion page",
+      card4: "CRM automation and nurturing",
+      impactLabel: "impact",
+      impactText: "Each project is designed to align brand identity, performance and user experience.",
+      item1: "+72% qualified leads",
+      item2: "3.1x ROAS in 90 days",
+      item3: "Real-time data steering",
+      item4: "SEO-optimized editorial line"
+    },
+    experience: {
+      meta: "Career path",
+      titleLine1: "Field",
+      titleLine2: "experience",
+      subtitle: "Assignments in startups, agencies and entrepreneurial settings to deliver end-to-end digital strategies.",
+      timelineLabel: "timeline",
+      job1Title: "Digital marketing consultant",
+      job1Meta: "2025 - Present <span>Freelance</span>",
+      job2Title: "Communication and social media assistant",
+      job2Meta: "2024 - 2025 <span>Digital agency</span>",
+      job3Title: "Growth marketing apprentice",
+      job3Meta: "2023 - 2024 <span>B2B startup</span>",
+      tagline: "Strategy, execution, measurement: a complete approach to help brands progress.",
+      cta: "Let's talk",
+      ticker1: "Digital acquisition",
+      ticker2: "Content strategy",
+      ticker3: "Email marketing",
+      ticker4: "KPI reporting"
     },
     footer: {
-      about: "About",
-      exhibitions: "Exhibitions",
-      collections: "Collections",
-      testimonials: "Testimonials",
-      location: "LA, California",
-      hours: "Office hours | Monday - Friday 11 AM - 2 PM",
-      copy: "© 2024 Modo Museum · All rights reserved"
+      home: "Home",
+      formation: "Education",
+      projects: "Projects",
+      experience: "Experience",
+      location: "France",
+      hours: "Available for apprenticeship, internship and freelance work",
+      copy: "© 2026 Clement Faillet Turon · All rights reserved"
     }
   }
 };
